@@ -26,3 +26,28 @@ The '_Basic Profile_' and '_Personal Details_' allow details to be shown via JQU
 The information displayed at the bottom is done so through JavaScript. 
 
 [[https://i.imgur.com/vzMd5H1.png]]
+
+all route points that are set up are as follows:
+
+app.get('/'
+***
+
+app.get('/home' - redirect to '/'
+***
+
+app.get('/grades'
+***
+
+app.get('/interests'
+***
+
+app.get('/pastWork'
+***
+
+app.get('/hello/_:name_'
+***
+
+app.get('/enter'
+***
+
+

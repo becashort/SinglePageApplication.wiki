@@ -3,7 +3,7 @@
 This project demonstrates a single page application using Node/Express. The index/homepage allows you pull in data using JQUERY AJAX. I have set it up to have multiple HTTP API get requests which locates files and other resources and displays them between div tags on the page. 
 
 
-![](/imageFolder/nav.png)
+![](/wiki/nav.png)
 
 
 This allows a steady flow of information being passed to the user without time delays etc. On first arrival on the site, a JavaScript alert box displays some text. 

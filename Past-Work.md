@@ -1,4 +1,4 @@
-# HTML page
+# HTML PAGE
 
 On this page the user can choose to hide or display the mp4 animations on the page using JQUERY buttons.
 
